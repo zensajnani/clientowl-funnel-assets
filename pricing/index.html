@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - ClientOwl | AI-Powered Client Acquisition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-900 antialiased bg-gradient-to-b from-gray-50 to-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/" class="flex items-center space-x-2">
+                    <div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                    </div>
+                    <span class="font-bold text-xl">ClientOwl</span>
+                </a>
+                <div class="flex items-center space-x-4">
+                    <a href="/" class="text-gray-600 hover:text-gray-900 transition-colors hidden sm:block">Home</a>
+                    <a href="#" class="text-gray-900 font-medium">Pricing</a>
+                    <a href="/" class="gradient-bg text-white px-5 py-2 rounded-full font-medium hover:shadow-lg transition-all text-sm">
+                        Get Early Access
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Pricing Hero -->
+    <section class="pt-32 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <div class="inline-flex items-center space-x-2 bg-brand-50 text-brand-700 px-4 py-2 rounded-full text-sm font-medium mb-6 border border-brand-100">
+                    <span class="flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-2 w-2 rounded-full bg-brand-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                    </span>
+                    <span>Limited time: First 100 get 50% off forever</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6">
+                    Simple pricing, <span class="gradient-text">powerful results</span>
+                </h1>
+                <p class="text-xl text-gray-600">
+                    Choose the plan that fits your agency. All plans include our AI-powered prospecting engine.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                
+                <!-- Starter Plan -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-lg card-hover">
+                    <div class="mb-6">
+                        <h3 class="text-xl font-bold mb-2">Starter</h3>
+                        <p class="text-gray-500 text-sm">For solo founders consulting part-time</p>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-extrabold">$49</span>
+                            <span class="text-gray-500 ml-2">/month</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-1">or $490/year (2 months free)</p>
+                    </div>
+                    <div class="mb-8">
+                        <ul class="space-y-4">
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">50 AI-discovered leads/month</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Basic lead scoring</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Email outreach (100/month)</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">1 user seat</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Email support</span>
+                            </li>
+                            <li class="flex items-start space-x-3 opacity-40">
+                                <svg class="w-5 h-5 text-gray-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                                <span class="text-gray-400">CRM integration</span>
+                            </li>
+                            <li class="flex items-start space-x-3 opacity-40">
+                                <svg class="w-5 h-5 text-gray-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                                <span class="text-gray-400">Custom AI training</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-4 border-2 border-gray-300 text-gray-700 font-semibold rounded-xl hover:border-brand-500 hover:text-brand-600 transition-all">
+                        Get Started
+                    </button>
+                </div>
+
+                <!-- Growth Plan (Popular) -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-brand-500 shadow-xl shadow-brand-100 card-hover relative transform md:-translate-y-4">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                        <span class="gradient-bg text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">Most Popular</span>
+                    </div>
+                    <div class="mb-6 pt-2">
+                        <h3 class="text-xl font-bold mb-2">Growth</h3>
+                        <p class="text-gray-500 text-sm">For growing agencies ready to scale</p>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-extrabold text-brand-600">$149</span>
+                            <span class="text-gray-500 ml-2">/month</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-1">or $1,490/year (2 months free)</p>
+                    </div>
+                    <div class="mb-8">
+                        <ul class="space-y-4">
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700 font-medium">250 AI-discovered leads/month</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Advanced lead scoring + intent signals</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Unlimited email outreach</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Up to 5 user seats</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Priority email & chat support</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">HubSpot, Salesforce, Pipedrive integrations</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">AI personalization templates</span>
+                            </li>
+                            <li class="flex items-start space-x-3 opacity-40">
+                                <svg class="w-5 h-5 text-gray-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                                <span class="text-gray-400">Dedicated account manager</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-4 gradient-bg text-white font-semibold rounded-xl hover:shadow-xl hover:scale-105 transition-all">
+                        Start Free Trial
+                    </button>
+                    <p class="text-center text-sm text-gray-400 mt-4">14-day free trial, no credit card required</p>
+                </div>
+
+                <!-- Agency Plan -->
+                <div class="bg-gray-900 rounded-3xl p-8 border border-gray-800 shadow-xl card-hover">
+                    <div class="mb-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Agency</h3>
+                        <p class="text-gray-400 text-sm">For established agencies with multiple clients</p>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex items-baseline">
+                            <span class="text-5xl font-extrabold text-white">$399</span>
+                            <span class="text-gray-400 ml-2">/month</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mt-1">or $3,990/year (2 months free)</p>
+                    </div>
+                    <div class="mb-8">
+                        <ul class="space-y-4">
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300"><strong class="text-white">Unlimited</strong> AI-discovered leads</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Predictive scoring + custom models</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Unlimited omnichannel outreach</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Unlimited user seats</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">24/7 priority phone, chat, email support</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">All CRM + custom integrations</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Custom AI trained on your data</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Dedicated account manager</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">White-label options</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-brand-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">API access</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-4 bg-white text-gray-900 font-semibold rounded-xl hover:bg-gray-100 hover:shadow-lg transition-all">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Comparison -->
+    <section class="pb-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Compare all features</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th class="text-left py-4 font-semibold text-gray-900">Feature</th>
+                            <th class="text-center py-4 font-semibold text-gray-900">Starter</th>
+                            <th class="text-center py-4 font-semibold text-brand-600">Growth</th>
+                            <th class="text-center py-4 font-semibold text-gray-900">Agency</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">AI-discovered leads</td>
+                            <td class="text-center py-4">50/month</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">250/month</td>
+                            <td class="text-center py-4">Unlimited</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">User seats</td>
+                            <td class="text-center py-4">1</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">5</td>
+                            <td class="text-center py-4">Unlimited</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">Email outreach</td>
+                            <td class="text-center py-4">100/month</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">Unlimited</td>
+                            <td class="text-center py-4">Unlimited</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">Lead scoring</td>
+                            <td class="text-center py-4">Basic</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">Advanced</td>
+                            <td class="text-center py-4">Predictive</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">CRM integrations</td>
+                            <td class="text-center py-4">—</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">✓</td>
+                            <td class="text-center py-4">✓ + Custom</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">AI personalization</td>
+                            <td class="text-center py-4">Basic</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">Advanced templates</td>
+                            <td class="text-center py-4">Custom trained</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">Support</td>
+                            <td class="text-center py-4">Email</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">Priority + Chat</td>
+                            <td class="text-center py-4">24/7 Phone + Dedicated</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">Analytics dashboard</td>
+                            <td class="text-center py-4">Basic</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">Advanced</td>
+                            <td class="text-center py-4">Custom reports</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">API access</td>
+                            <td class="text-center py-4">—</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">—</td>
+                            <td class="text-center py-4">✓</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4">White-label</td>
+                            <td class="text-center py-4">—</td>
+                            <td class="text-center py-4 text-brand-600 font-medium">—</td>
+                            <td class="text-center py-4">✓</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="pb-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Frequently asked questions</h2>
+            <div class="space-y-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-2">Can I change plans later?</h3>
+                    <p class="text-gray-600">Yes, you can upgrade or downgrade at any time. Upgrades happen immediately, downgrades take effect at the start of your next billing cycle.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-2">Is there a free trial?</h3>
+                    <p class="text-gray-600">Yes! Growth and Agency plans include a 14-day free trial with full access. Starter plans can try Growth free for 14 days.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-2">Do you offer annual discounts?</h3>
+                    <p class="text-gray-600">Yes! All annual plans include 2 months free (about 17% off). Plus first 100 waitlist members get an additional 50% off forever.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-2">What happens if I exceed my lead limit?</h3>
+                    <p class="text-gray-600">We never cut you off mid-month. If you're consistently hitting limits, we'll reach out to discuss upgrading your plan at a pro-rated rate.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-2">Do I need to connect my email?</h3>
+                    <p class="text-gray-600">Yes, we connect to your existing email (Gmail, Outlook, or any SMTP) to send personalized outreach. We never send from our domain to protect your deliverability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="pb-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gradient-bg rounded-3xl p-8 md:p-12 text-center">
+                <h2 class="text-3xl font-bold text-white mb-4">Still have questions?</h2>
+                <p class="text-brand-100 text-xl mb-8">Book a demo and see ClientOwl in action. No commitment required.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <button class="bg-white text-brand-600 px-8 py-4 rounded-xl font-semibold hover:shadow-lg transition-all">
+                        Book a Demo
+                    </button>
+                    <a href="/" class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/10 transition-all">
+                        Join the Waitlist
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                    </div>
+                    <span class="font-bold text-xl text-white">ClientOwl</span>
+                </div>
+                <p class="text-gray-400 text-sm">© 2025 ClientOwl. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

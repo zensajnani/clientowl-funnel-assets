@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onboarding Flow Wireframes - ClientOwl</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .wireframe-border {
+            border: 2px dashed #cbd5e1;
+        }
+        .wireframe-box {
+            border: 2px solid #e2e8f0;
+            background: #f8fafc;
+        }
+        .wireframe-element {
+            border: 2px solid #cbd5e1;
+            background: white;
+        }
+        .screen-shadow {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+        .flow-arrow {
+            position: relative;
+        }
+        .flow-arrow::after {
+            content: '';
+            position: absolute;
+            right: -40px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 32px;
+            height: 2px;
+            background: #3b82f6;
+        }
+        .flow-arrow::before {
+            content: '';
+            position: absolute;
+            right: -40px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 8px solid transparent;
+            border-left: 12px solid #3b82f6;
+            margin-left: 32px;
+        }
+        @media (max-width: 768px) {
+            .flow-arrow::after,
+            .flow-arrow::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-900 antialiased bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/" class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                    </div>
+                    <span class="font-bold text-xl">ClientOwl</span>
+                </a>
+                <div class="text-sm text-gray-500">
+                    Onboarding Flow Wireframes
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-6">
+                    Onboarding Flow <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Wireframes</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    End-to-end user journey from signup to first qualified lead. Designed for maximum activation and time-to-value.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flow Overview -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold mb-8">Flow Overview</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-4 text-center text-sm">
+                    <div class="flow-arrow">
+                        <div class="bg-blue-50 p-4 rounded-xl border-2 border-blue-200">
+                            <div class="font-semibold text-blue-900">1. Welcome</div>
+                            <div class="text-xs text-blue-600 mt-1">30 sec</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">
+                        <div class="bg-green-50 p-4 rounded-xl border-2 border-green-200">
+                            <div class="font-semibold text-green-900">2. Quick Win</div>
+                            <div class="text-xs text-green-600 mt-1">60 sec</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">
+                        <div class="bg-yellow-50 p-4 rounded-xl border-2 border-yellow-200">
+                            <div class="font-semibold text-yellow-900">3. ICP Setup</div>
+                            <div class="text-xs text-yellow-600 mt-1">2 min</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">
+                        <div class="bg-orange-50 p-4 rounded-xl border-2 border-orange-200">
+                            <div class="font-semibold text-orange-900">4. Connect</div>
+                            <div class="text-xs text-orange-600 mt-1">2 min</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">
+                        <div class="bg-red-50 p-4 rounded-xl border-2 border-red-200">
+                            <div class="font-semibold text-red-900">5. Review</div>
+                            <div class="text-xs text-red-600 mt-1">1 min</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">
+                        <div class="bg-purple-50 p-4 rounded-xl border-2 border-purple-200">
+                            <div class="font-semibold text-purple-900">6. Activate</div>
+                            <div class="text-xs text-purple-600 mt-1">30 sec</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="bg-gray-900 p-4 rounded-xl border-2 border-gray-700 text-white">
+                            <div class="font-semibold">7. Dashboard</div>
+                            <div class="text-xs text-gray-400 mt-1">Success!</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 text-center text-sm text-gray-500">
+                    Total onboarding time: ~7 minutes
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 1: Welcome & Goal Setting -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-bold">Step 1</span>
+                <h2 class="text-2xl font-bold">Welcome & Goal Setting</h2>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Wireframe Mobile -->
+                <div class="screen-shadow bg-gray-800 rounded-[3rem] p-3 mx-auto w-full max-w-[320px]">
+                    <div class="bg-white rounded-[2.5rem] h-[640px] overflow-hidden">
+                        <!-- Status Bar -->
+                        <div class="h-12 bg-white flex items-center justify-center border-b">
+                            <div class="w-20 h-1 bg-gray-300 rounded-full"></div>
+                        </div>
+                        <!-- Progress -->
+                        <div class="px-6 pt-6 pb-2">
+                            <div class="flex gap-1">
+                                <div class="h-1 flex-1 bg-blue-500 rounded-full"></div>
+                                <div class="h-1 flex-1 bg-gray-200 rounded-full"></div>
+                                <div class="h-1 flex-1 bg-gray-200 rounded-full"></div>
+                                <div class="h-1 flex-1 bg-gray-200 rounded-full"></div>
+                                <div class="h-1 flex-1 bg-gray-200 rounded-full"></div>
+                                <div class="h-1 flex-1 bg-gray-200 rounded-full"></div>
+                            </div>
+                            <div class="text-xs text-gray-400 mt-2">Step 1 of 6</div>
+                        </div>
+                        <!-- Content -->
+                        <div class="px-6 py-8">
+                            <div class="text-5xl mb-4">🎯</div>
+                            <h3 class="text-2xl font-bold mb-2">Welcome to ClientOwl!</h3>
+                            <p class="text-gray-600 text-sm mb-6">Let's get you set up in under 7 minutes. First, what brings you here?</p>
+                            
+                            <div class="space-y-3">
+                                <button class="wireframe-element w-full p-4 rounded-xl text-left hover:border-blue-400">
+                                    <div class="font-medium">Ad agency</div>
+                                    <div class="text-sm text-gray-500">Ged ads, creative services</div>
+                                </button>
+                                <button class="wireframe-element w-full p-4 rounded-xl text-left hover:border-blue-400">
+                                    <div class="font-medium">Web dev shop</div>
+                                    <div class="text-sm text-gray-500">Custom builds, Shopify sites</div>
+                                </button>
+                                <button class="wireframe-element w-full p-4 rounded-xl text-left hover:border-blue-400">
+                                    <div class="font-medium">Marketing agency</div>
+                                    <div class="text-sm text-gray-500">SEO, content, growth</div>
+                                </button>
+                                <button class="wireframe-element w-full p-4 rounded-xl text-left hover:border-blue-400">
+                                    <div class="font-medium">Other</div>
+                                    <div class="text-sm text-gray-500">Consulting, freelance, etc.</div>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Bottom Button -->
+                        <div class="absolute bottom-0 left-0 right-0 p-6 bg-white border-t">
+                            <button class="w-full bg-blue-500 text-white py-3 rounded-xl font-semibold">
+                                Continue
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desktop Wireframe -->
+                <div class="lg:col-span-2 bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                    <h3 class="font-semibold text-gray-500 text-sm uppercase tracking-wide mb-6">Desktop View</h3>
+                    <div class="wireframe-border bg-gray-50 rounded-xl p-8 h-[500px]">
+                        <div class="max-w-2xl mx-auto">
+                            <!-- Progress -->
+                            <div class="flex items-center justify-center gap-2 mb-12">
+                                <div class="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+                                <div class="w-16 h-1 bg-blue-200"></div>
+                                <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">2</div>
+                                <div class="w-16 h-1 bg-gray-200"></div>
+                                <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">3</div>
+                                <div class="w-16 h-1 bg-gray-200"></div>
+                                <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">4</div>
+                                <div class="w-16 h-1 bg-gray-200"></div>
+                                <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">5</div>
+                                <div class="w-16 h-1 bg-gray-200"></div>
+                                <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">6</div>
+                            </div>
+                            
+                            <div class="text-center mb-8">
+                                <div class="text-6xl mb-4">🎯</div>
+                                <h2 class="text-3xl font-bold mb-2">Welcome to ClientOwl!</h2>
+                                <p class="text-gray-600">Let's get you set up in under 7 minutes</p>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <button class="wireframe-box p-6 rounded-xl hover:border-blue-400 transition-all">
+                                    <div class="text-3xl mb-2">📢</div>
+                                    <div class="font-semibold">Ad agency</div>
+                                </button>
+                                <button class="wireframe-box p-6 rounded-xl hover:border-blue-400 transition-all">
+                                    <div class="text-3xl mb-2">💻</div>
+                                    <div class="font-semibold">Web dev shop</div>
+                                </button>
+                                <button class="wireframe-box p-6 rounded-xl hover:border-blue-400 transition-all">
+                                    <div class="text-3xl mb-2">📈</div>
+                                    <div class="font-semibold">Marketing agency</div>
+                                </button>
+                                <button class="wireframe-box p-6 rounded-xl hover:border-blue-400 transition-all">
+                                    <div class="text-3xl mb-2">✨</div>
+                                    <div class="font-semibold">Other</div>
+                                </button>
+                            </div>
+                            
+                            <div class="flex justify-between mt-8">
+                                <button class="text-gray-400">Skip personalization →</button>
+                                <button class="bg-blue-500 text-white px-8 py-3 rounded-xl font-semibold">Continue</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Capture user intent and set expectations. Single choice reduces cognitive load.
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 2: Quick Win - First Lead Preview -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-bold">Step 2</span>
+                <h2 class="text-2xl font-bold">Quick Win - Lead Preview</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="max-w-4xl mx-auto">
+                        <!-- Progress -->
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">3</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">4</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">5</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">6</div>
+                        </div>
+                        
+                        <div class="text-center mb-8">
+                            <div class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                                ✨ Your first 3 leads ready!
+                            </div>
+                            <h2 class="text-2xl font-bold mb-2">Here's what ClientOwl found for you</h2>
+                            <p class="text-gray-600">We analyzed your industry and found companies showing buying signals</p>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-3 gap-4 mb-8">
+                            <!-- Lead Card 1 -->
+                            <div class="wireframe-element bg-white rounded-xl p-4">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">🏢</div>
+                                    <div>
+                                        <div class="font-semibold">TechFlow Inc.</div>
+                                        <div class="text-sm text-gray-500">SaaS · $5M raised</div>
+                                    </div>
+                                </div>
+                                <div class="text-sm text-green-600 bg-green-50 px-2 py-1 rounded inline-block">🔥 High intent</div>
+                                <div class="mt-3 text-xs text-gray-500">Hiring: Head of Marketing, Growth Lead</div>
+                            </div>
+                            
+                            <!-- Lead Card 2 -->
+                            <div class="wireframe-element bg-white rounded-xl p-4">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">🚀</div>
+                                    <div>
+                                        <div class="font-semibold">Nova Labs</div>
+                                        <div class="text-sm text-gray-500">E-commerce · 50 employees</div>
+                                    </div>
+                                </div>
+                                <div class="text-sm text-yellow-600 bg-yellow-50 px-2 py-1 rounded inline-block">⚡ Medium intent</div>
+                                <div class="mt-3 text-xs text-gray-500">Launching new product line</div>
+                            </div>
+                            
+                            <!-- Lead Card 3 -->
+                            <div class="wireframe-element bg-white rounded-xl p-4">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">💼</div>
+                                    <div>
+                                        <div class="font-semibold">Elevate Co</div>
+                                        <div class="text-sm text-gray-500">Finance · $50M ARR</div>
+                                    </div>
+                                </div>
+                                <div class="text-sm text-green-600 bg-green-50 px-2 py-1 rounded inline-block">🔥 High intent</div>
+                                <div class="mt-3 text-xs text-gray-500">Reviewing agency RFP</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <p class="text-gray-600 mb-4">👆 Want leads like these auto-delivered weekly?</p>
+                            <button class="bg-green-500 text-white px-8 py-3 rounded-xl font-semibold">Continue Setup →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Deliver immediate value ("Aha! moment") before asking for setup work. Shows the promise.
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 3: ICP Configuration -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm font-bold">Step 3</span>
+                <h2 class="text-2xl font-bold">Ideal Customer Profile Setup</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="max-w-3xl mx-auto">
+                        <!-- Progress -->
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-yellow-200"></div>
+                            <div class="w-8 h-8 bg-yellow-500 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">4</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">5</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">6</div>
+                        </div>
+                        
+                        <div class="text-center mb-8">
+                            <div class="text-4xl mb-2">🎯</div>
+                            <h2 class="text-2xl font-bold mb-2">Who's your dream client?</h2>
+                            <p class="text-gray-600">The more specific, the better leads you'll get</p>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <!-- Industry -->
+                            <div>
+                                <label class="font-semibold block mb-2">Industry / Vertical</label>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">SaaS ✕</span>
+                                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">E-commerce ✕</span>
+                                    <input type="text" placeholder="+ Add more" class="border border-gray-300 rounded-full px-4 py-1 text-sm">
+                                </div>
+                            </div>
+                            
+                            <!-- Company Size -->
+                            <div>
+                                <label class="font-semibold block mb-2">Company Size</label>
+                                <div class="flex gap-4">
+                                    <button class="wireframe-box flex-1 p-3 rounded-lg text-center hover:border-blue-400">
+                                        <div class="font-medium">Startup</div>
+                                        <div class="text-xs text-gray-500">10-50 emp</div>
+                                    </button>
+                                    <button class="wireframe-box flex-1 p-3 rounded-lg text-center border-blue-500 bg-blue-50">
+                                        <div class="font-medium text-blue-700">Mid-market</div>
+                                        <div class="text-xs text-blue-600">50-500 emp</div>
+                                    </button>
+                                    <button class="wireframe-box flex-1 p-3 rounded-lg text-center hover:border-blue-400">
+                                        <div class="font-medium">Enterprise</div>
+                                        <div class="text-xs text-gray-500">500+ emp</div>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Budget -->
+                            <div>
+                                <label class="font-semibold block mb-2">Monthly Budget Range</label>
+                                <div class="flex items-center gap-4">
+                                    <span class="text-gray-500">$1k</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full relative">
+                                        <div class="absolute left-1/3 right-1/4 h-2 bg-blue-500 rounded-full"></div>
+                                        <div class="absolute left-1/3 w-4 h-4 bg-blue-500 rounded-full -mt-1 -ml-2"></div>
+                                        <div class="absolute right-1/4 w-4 h-4 bg-blue-500 rounded-full -mt-1 -ml-2"></div>
+                                    </div>
+                                    <span class="text-gray-500">$50k+</span>
+                                </div>
+                                <div class="text-center text-sm text-blue-600 mt-2">$5,000 - $20,000 / month</div>
+                            </div>
+                            
+                            <!-- Buying Signals -->
+                            <div>
+                                <label class="font-semibold block mb-2">Buying Signals to Watch</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="flex items-center gap-2 wireframe-box p-3 rounded-lg">
+                                        <input type="checkbox" checked class="w-5 h-5 text-blue-500">
+                                        <span>Recently raised funding</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 wireframe-box p-3 rounded-lg">
+                                        <input type="checkbox" checked class="w-5 h-5 text-blue-500">
+                                        <span>Hiring for marketing roles</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 wireframe-box p-3 rounded-lg">
+                                        <input type="checkbox" class="w-5 h-5">
+                                        <span>New product launches</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 wireframe-box p-3 rounded-lg">
+                                        <input type="checkbox" checked class="w-5 h-5 text-blue-500">
+                                        <span>Website redesign</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center mt-8 pt-6 border-t">
+                            <button class="text-gray-500">← Back</button>
+                            <button class="bg-yellow-500 text-white px-8 py-3 rounded-xl font-semibold">Save & Continue →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Train the AI on what good looks like. Pre-filled with smart defaults to reduce work.
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 4: Email & CRM Connection -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-bold">Step 4</span>
+                <h2 class="text-2xl font-bold">Email & CRM Connection</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="max-w-3xl mx-auto">
+                        <!-- Progress -->
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-orange-200"></div>
+                            <div class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">5</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">6</div>
+                        </div>
+                        
+                        <div class="text-center mb-8">
+                            <div class="text-4xl mb-2">🔗</div>
+                            <h2 class="text-2xl font-bold mb-2">Connect your tools</h2>
+                            <p class="text-gray-600">ClientOwl works with your existing stack</p>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <!-- Email Connection -->
+                            <div class="wireframe-element bg-white rounded-xl p-6">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="text-2xl">📧</div>
+                                    <div>
+                                        <div class="font-semibold">Email Provider</div>
+                                        <div class="text-sm text-gray-500">Required for sending outreach</div>
+                                    </div>
+                                </div>
+                                <div class="space-y-3">
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-blue-500 rounded"></div>
+                                        <span>Google Workspace / Gmail</span>
+                                    </button>
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-blue-800 rounded"></div>
+                                        <span>Microsoft Outlook</span>
+                                    </button>
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-gray-400 rounded"></div>
+                                        <span>Other SMTP</span>
+                                    </button>
+                                </div>
+                                <div class="mt-4 p-3 bg-orange-50 rounded-lg text-sm text-orange-700">
+                                    <strong>🔒 Security:</strong> We use OAuth 2.0. We never store your password.
+                                </div>
+                            </div>
+                            
+                            <!-- CRM Connection (Optional) -->
+                            <div class="wireframe-element bg-white rounded-xl p-6">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="text-2xl">🗄️</div>
+                                    <div>
+                                        <div class="font-semibold">CRM (Optional)</div>
+                                        <div class="text-sm text-gray-500">Auto-sync qualified leads</div>
+                                    </div>
+                                </div>
+                                <div class="space-y-3">
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-orange-500 rounded"></div>
+                                        <span>HubSpot</span>
+                                    </button>
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-blue-500 rounded"></div>
+                                        <span>Salesforce</span>
+                                    </button>
+                                    <button class="w-full wireframe-box p-3 rounded-lg flex items-center gap-3 hover:border-orange-400">
+                                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                                        <span>Pipedrive</span>
+                                    </button>
+                                </div>
+                                <div class="mt-4">
+                                    <button class="text-orange-600 text-sm font-medium underline">Skip for now →</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-center mt-8">
+                            <button class="bg-orange-500 text-white px-8 py-3 rounded-xl font-semibold disabled:opacity-50" disabled>
+                                Continue →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Connect to user's existing workflow. Only email is required; CRM is optional to reduce friction.
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 5: Review & Personalize -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-bold">Step 5</span>
+                <h2 class="text-2xl font-bold">Review & Personalize Outreach</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="max-w-3xl mx-auto">
+                        <!-- Progress -->
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-red-200"></div>
+                            <div class="w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center text-sm font-bold">5</div>
+                            <div class="w-16 h-1 bg-gray-200"></div>
+                            <div class="w-8 h-8 bg-gray-200 text-gray-500 rounded-full flex items-center justify-center text-sm">6</div>
+                        </div>
+                        
+                        <div class="text-center mb-8">
+                            <div class="text-4xl mb-2">✍️</div>
+                            <h2 class="text-2xl font-bold mb-2">Review your AI settings</h2>
+                            <p class="text-gray-600">This is how ClientOwl will write your first outreach email</p>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <!-- Sender Profile -->
+                            <div class="wireframe-element bg-white rounded-xl p-6">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-xl">You</div>
+                                    <div class="flex-1">
+                                        <div class="flex items-center gap-2">
+                                            <span class="font-semibold">Alex Johnson</span>
+                                            <span class="text-gray-400">|</span>
+                                            <span class="text-gray-600">CEO, Acme Digital</span>
+                                            <button class="text-blue-500 text-sm">✎ Edit</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border-l-2 border-gray-200 pl-4 ml-6">
+                                    <div class="text-sm text-gray-500 mb-1">Your value proposition (AI will reference this):</div>
+                                    <div class="text-sm p-3 bg-gray-50 rounded-lg">
+                                        "We help SaaS companies acquire customers through data-driven marketing. In the past year, we've generated $2M+ in pipeline for our clients."
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Sample Email -->
+                            <div class="wireframe-element bg-white rounded-xl p-6">
+                                <div class="flex items-center justify-between mb-4">
+                                    <h3 class="font-semibold">Preview: First outreach email</h3>
+                                    <span class="text-green-600 text-sm bg-green-50 px-2 py-1 rounded">AI Generated</span>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 text-sm space-y-2">
+                                    <div><strong>Subject:</strong> Congrats on TechFlow's Series A — quick question</div>
+                                    <div class="pt-2 border-t">
+                                        <p>Hi {{first_name}},</p>
+                                        <p class="mt-2">Saw TechFlow just raised $5M — congratulations! 🎉</p>
+                                        <p class="mt-2">Most SaaS companies at this stage I talk to are facing the same challenge: scaling customer acquisition while keeping CAC under control.</p>
+                                        <p class="mt-2">We helped {{similar_company}} generate $2M in pipeline in 6 months using a data-driven approach. Curious if you're thinking about your marketing strategy for this growth phase?</p>
+                                        <p class="mt-2">Either way, congrats again on the raise!</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-2 mt-4">
+                                    <button class="flex-1 wireframe-box py-2 rounded-lg text-center hover:bg-gray-50">👍 Approve</button>
+                                    <button class="flex-1 wireframe-box py-2 rounded-lg text-center hover:bg-gray-50">✏️ Edit</button>
+                                    <button class="flex-1 wireframe-box py-2 rounded-lg text-center hover:bg-gray-50">🔄 Regenerate</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Settings Summary -->
+                            <div class="wireframe-element bg-white rounded-xl p-6">
+                                <h3 class="font-semibold mb-4">Settings Summary</h3>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <span class="text-gray-500">Targets:</span>
+                                        <span class="ml-2">SaaS, E-commerce (Mid-market)</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-gray-500">Weekly leads:</span>
+                                        <span class="ml-2">~50</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-gray-500">Email connected:</span>
+                                        <span class="ml-2 text-green-600">alex@acmedigital.com ✓</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-gray-500">CRM:</span>
+                                        <span class="ml-2 text-gray-400">Not connected</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center mt-8 pt-6 border-t">
+                            <button class="text-gray-500">← Back</button>
+                            <button class="bg-red-500 text-white px-8 py-3 rounded-xl font-semibold">Activate ClientOwl →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Build trust by showing exactly what will happen. Gives user control before committing.
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 6: Activation Success -->
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-bold">Step 6</span>
+                <h2 class="text-2xl font-bold">Activation Confirmation</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="max-w-2xl mx-auto text-center">
+                        <!-- Progress -->
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                            <div class="w-16 h-1 bg-green-200"></div>
+                            <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm">✓</div>
+                        </div>
+                        
+                        <div class="text-6xl mb-6">🎉</div>
+                        <h2 class="text-3xl font-bold mb-4">You're all set!</h2>
+                        <p class="text-gray-600 mb-8">ClientOwl is now scanning for your ideal clients...</p>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 text-left mb-8">
+                            <h3 class="font-semibold mb-4">What happens next:</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm flex-shrink-0">1</div>
+                                    <div>
+                                        <div class="font-medium">AI is scanning now</div>
+                                        <div class="text-sm text-gray-500">First batch of leads arriving in your inbox within 24 hours</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm flex-shrink-0">2</div>
+                                    <div>
+                                        <div class="font-medium">Review before sending</div>
+                                        <div class="text-sm text-gray-500">You'll approve every outreach before it goes out (for the first week)</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm flex-shrink-0">3</div>
+                                    <div>
+                                        <div class="font-medium">Weekly lead digest</div>
+                                        <div class="text-sm text-gray-500">Every Monday, get your curated list of high-intent prospects</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <button class="w-full bg-purple-500 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-lg transition-all">
+                                Go to Dashboard →
+                            </button>
+                            <button class="w-full wireframe-box py-3 rounded-xl hover:border-purple-400">
+                                📖 Read the Getting Started Guide
+                            </button>
+                        </div>
+                        
+                        <!-- Next Lead Preview -->
+                        <div class="mt-8 p-4 bg-purple-50 rounded-xl border border-purple-100">
+                            <div class="text-sm text-purple-700">
+                                🔔 <strong>Early access perk:</strong> Your first 3 leads are being prioritized for faster delivery
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Clear next steps reduce anxiety. Reinforces value and sets expectations for ongoing engagement.
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="bg-gray-900 text-white px-3 py-1 rounded-full text-sm font-bold">Live</span>
+                <h2 class="text-2xl font-bold">Dashboard Preview</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+                <div class="wireframe-border bg-gray-50 rounded-xl p-8">
+                    <div class="bg-gray-900 rounded-xl overflow-hidden">
+                        <!-- Dashboard Header -->
+                        <div class="bg-gray-800 px-6 py-4 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                                    </svg>
+                                </div>
+                                <span class="font-bold text-white">ClientOwl</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="text-gray-400 text-sm">Leads queue: 12 ready</span>
+                                <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+                            </div>
+                        </div>
+                        <!-- Dashboard Content -->
+                        <div class="p-6">
+                            <div class="grid grid-cols-4 gap-4 mb-6">
+                                <div class="bg-gray-800 p-4 rounded-lg">
+                                    <div class="text-gray-400 text-sm">Leads this week</div>
+                                    <div class="text-2xl font-bold text-white">47</div>
+                                    <div class="text-green-400 text-sm">+12% ↑</div>
+                                </div>
+                                <div class="bg-gray-800 p-4 rounded-lg">
+                                    <div class="text-gray-400 text-sm">Emails sent</div>
+                                    <div class="text-2xl font-bold text-white">23</div>
+                                    <div class="text-green-400 text-sm">+5 ↑</div>
+                                </div>
+                                <div class="bg-gray-800 p-4 rounded-lg">
+                                    <div class="text-gray-400 text-sm">Response rate</div>
+                                    <div class="text-2xl font-bold text-white">34%</div>
+                                    <div class="text-green-400 text-sm">+3% ↑</div>
+                                </div>
+                                <div class="bg-gray-800 p-4 rounded-lg">
+                                    <div class="text-gray-400 text-sm">Meetings booked</div>
+                                    <div class="text-2xl font-bold text-white">4</div>
+                                    <div class="text-gray-500 text-sm">This week</div>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="col-span-2 bg-gray-800 p-4 rounded-lg">
+                                    <div class="font-semibold text-white mb-4">Recent Leads</div>
+                                    <div class="space-y-2">
+                                        <div class="bg-gray-700 p-3 rounded flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-blue-500 rounded"></div>
+                                            <div class="flex-1">
+                                                <div class="text-white text-sm font-medium">TechFlow Inc.</div>
+                                                <div class="text-gray-400 text-xs">Just raised $5M · High intent</div>
+                                            </div>
+                                            <button class="text-blue-400 text-sm">Review →</button>
+                                        </div>
+                                        <div class="bg-gray-700 p-3 rounded flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-purple-500 rounded"></div>
+                                            <div class="flex-1">
+                                                <div class="text-white text-sm font-medium">Nova Labs</div>
+                                                <div class="text-gray-400 text-xs">E-commerce · Medium intent</div>
+                                            </div>
+                                            <button class="text-blue-400 text-sm">Review →</button>
+                                        </div>
+                                        <div class="bg-gray-700 p-3 rounded flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-green-500 rounded"></div>
+                                            <div class="flex-1">
+                                                <div class="text-white text-sm font-medium">Growth Co</div>
+                                                <div class="text-gray-400 text-xs">Hiring marketing roles · High intent</div>
+                                            </div>
+                                            <button class="text-blue-400 text-sm">Review →</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-800 p-4 rounded-lg">
+                                    <div class="font-semibold text-white mb-4">AI Activity</div>
+                                    <div class="space-y-3 text-sm">
+                                        <div class="flex items-start gap-2">
+                                            <span class="text-green-400">●</span>
+                                            <span class="text-gray-300">Found 12 new leads</span>
+                                        </div>
+                                        <div class="flex items-start gap-2">
+                                            <span class="text-blue-400">●</span>
+                                            <span class="text-gray-300">Drafted 5 emails</span>
+                                        </div>
+                                        <div class="flex items-start gap-2">
+                                            <span class="text-purple-400">●</span>
+                                            <span class="text-gray-300">Scored 23 companies</span>
+                                        </div>
+                                    </div>
+                                    <div class="mt-4 pt-4 border-t border-gray-700">
+                                        <div class="text-gray-400 text-xs">Last updated: 2 min ago</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-gray-600 text-sm">
+                <strong>Purpose:</strong> Shows the end state - a live dashboard with actionable leads and clear metrics.
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary -->
+    <section class="pb-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-900 rounded-2xl p-8 text-white">
+                <h2 class="text-2xl font-bold mb-6">Onboarding Flow Insights</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="font-semibold text-blue-400 mb-2">✨ Key Design Principles</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• Quick win delivered before setup work</li>
+                            <li>Smart defaults reduce cognitive load</li>
+                            <li>Progressive disclosure (easy → complex)</li>
+                            <li>Preview builds trust before activation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-blue-400 mb-2">📊 Target Metrics</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>• Completion rate: 70%+</li>
+                            <li>Time-to-first-value: < 24 hours</li>
+                            <li>Time to complete: < 7 minutes</li>
+                            <li>Activation rate: 80%+</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-gray-500 text-sm">
+                ClientOwl Onboarding Wireframes · Created for UX review
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
